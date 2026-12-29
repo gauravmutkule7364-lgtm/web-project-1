@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phonebook Mobiles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: semantic tags and a drop-down menu using <details> -->
+  <header>
+    <a class="brand" href="#home">Phonebook Mobiles</a>
+    <details>
+      <summary>&#9776; Menu</summary>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#phones">Phones</a>
+        <a href="#laptops">Laptops</a>
+        <a href="#gadgets">Gadgets</a>
+        <a href="#compare">Compare</a>
+        <a href="#guide">Buying Guide</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+  </header>
+
+  <main>
+
+    <!-- HOME: radio button filters and product cards -->
+    <section class="page" id="home">
+    <div class="hero">
+      <h1>Find your next phone, laptop or gadget</h1>
+      <p>Compare prices and ratings in one place.</p>
+    </div>
+    <fieldset>
+      <legend>Browse by category</legend>
+      <label><input type="radio" name="home-cat" checked> All</label>
+      <label><input type="radio" name="home-cat" id="home-cat-phone"> Smartphones</label>
+      <label><input type="radio" name="home-cat" id="home-cat-laptop"> Laptops</label>
+      <label><input type="radio" name="home-cat" id="home-cat-gadget"> Gadgets</label>
+    </fieldset>
+    <fieldset>
+      <legend>Pick an offer</legend>
+      <label><input type="radio" name="home-band" checked> All</label>
+      <label><input type="radio" name="home-band" id="home-band-budget"> Under ₹15,000</label>
+      <label><input type="radio" name="home-band" id="home-band-value"> ₹15,000–₹60,000</label>
+      <label><input type="radio" name="home-band" id="home-band-premium"> Over ₹60,000</label>
+    </fieldset>
+    <div class="grid">
+      <article class="card" data-cat="gadget" data-band="budget">
+        <img src="images/img01.jpg" alt="Buds Elite V2 TWS" loading="lazy">
+        <h3>Buds Elite V2 TWS</h3>
+        <p class="price">₹599</p>
+        <p>★ 3.9 / 5 · 3,330 ratings</p>
+        <ul>
+          <li>Advertised 70-hour battery life</li>
+          <li>13 mm driver and dual-mic ENC</li>
+          <li>Bluetooth version 5.4</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/truke-buds-elite-v2-tws-w-70h-battery-13mm-driver-dual-mic-enc-fast-charge-bt-6-0-bluetooth/p/itmd632ff78a2c32?pid=ACCHKHRKMTE4ZEYT&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="gadget" data-band="budget">
+        <img src="images/img02.jpg" alt="Super Buds Pro GT99" loading="lazy">
+        <h3>Super Buds Pro GT99</h3>
+        <p class="price">₹899</p>
+        <p>★ 4.0 / 5 · 38,060 ratings</p>
+        <ul>
+          <li>Advertised 70-hour battery life</li>
+          <li>Dual pairing and four-mic ENC</li>
+          <li>Advertised 35 ms low-latency mode</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/number-super-buds-pro-gt99-earbuds-70h-battery-dual-pairing-4-mic-enc-35ms-latency-bluetooth/p/itm8a492a1ca023d?pid=ACCGRZSFXMYJVRZY&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="gadget" data-band="budget">
+        <img src="images/img03.jpg" alt="Mustang Dyno" loading="lazy">
+        <h3>Mustang Dyno</h3>
+        <p class="price">₹1,299</p>
+        <p>★ 4.1 / 5 · 2,16,438 ratings</p>
+        <ul>
+          <li>Bluetooth version 5.4</li>
+          <li>Advertised 60-hour battery life</li>
+          <li>Dual pairing and four-mic ENC</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/goboult-mustang-dyno-60hrs-dual-pairing-app-support-4-mic-enc-5-4v-bluetooth/p/itm768722b141de7?pid=ACCH949VEY3FGK2D&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="budget">
+        <img src="images/img04.webp" alt="Galaxy F07" loading="lazy">
+        <h3>Galaxy F07</h3>
+        <p class="price">₹11,999</p>
+        <p>★ 4.2 / 5 · 12,893 ratings</p>
+        <ul>
+          <li>4 GB RAM · 64 GB storage</li>
+          <li>6.7-inch HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/samsung-galaxy-f07-green-64-gb/p/itm351e5b1fba4c1?pid=MOBHQGZQ92HBC3DG&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="budget">
+        <img src="images/img05.webp" alt="Nova 2 5G" loading="lazy">
+        <h3>Nova 2 5G</h3>
+        <p class="price">₹13,999</p>
+        <p>★ 4.2 / 5 · 12,165 ratings</p>
+        <ul>
+          <li>4 GB RAM · 64 GB storage</li>
+          <li>6.745-inch HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/ai-nova-2-5g-purple-64-gb/p/itm07c0f38f44c5c?pid=MOBHKHPYYEJCZCAA&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="value">
+        <img src="images/img06.webp" alt="Redmi 15 5G" loading="lazy">
+        <h3>Redmi 15 5G</h3>
+        <p class="price">₹21,940</p>
+        <p>★ 4.3 / 5 · 3,615 ratings</p>
+        <ul>
+          <li>6 GB RAM · 128 GB storage</li>
+          <li>6.9-inch display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/redmi-15-5g-sandy-purple-128-gb/p/itmd7bced8727891?pid=MOBHFH95KX2GA62H&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="value">
+        <img src="images/img07.webp" alt="T5 Lite 5G" loading="lazy">
+        <h3>T5 Lite 5G</h3>
+        <p class="price">₹22,999</p>
+        <p>★ 4.3 / 5 · 11,924 ratings</p>
+        <ul>
+          <li>6 GB RAM · 128 GB storage</li>
+          <li>6.74-inch HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/vivo-t5-lite-44w-5g-wave-blue-128-gb/p/itm5420c578ec2df?pid=MOBHNDTD57UJUK9Q&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="value">
+        <img src="images/img08.webp" alt="P4x 5G" loading="lazy">
+        <h3>P4x 5G</h3>
+        <p class="price">₹23,999</p>
+        <p>★ 4.3 / 5 · 12,251 ratings</p>
+        <ul>
+          <li>8 GB RAM · 128 GB storage</li>
+          <li>6.72-inch Full HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/realme-p4x-5g-matte-silver-128-gb/p/itm575b1540859e4?pid=MOBHN7A8HYC9BPAU&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="value">
+        <img src="images/img09.webp" alt="Nord CE6 Lite" loading="lazy">
+        <h3>Nord CE6 Lite</h3>
+        <p class="price">₹28,723</p>
+        <p>★ 4.3 / 5 · 2,011 ratings</p>
+        <ul>
+          <li>6 GB RAM · 128 GB storage</li>
+          <li>6.72-inch Full HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/oneplus-nord-ce6-lite-vivid-mint-128-gb/p/itm58b0468d235f0?pid=MOBHN8CVXZNTVTKZ&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="laptop" data-band="value">
+        <img src="images/img10.webp" alt="HP 16 WUXGA" loading="lazy">
+        <h3>HP 16 WUXGA</h3>
+        <p class="price">₹45,490</p>
+        <p>★ 4.8 / 5 · 6 ratings</p>
+        <ul>
+          <li>AMD Athlon Dual Core Silver 10</li>
+          <li>8 GB LPDDR5 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/hp-16-wuxga-2026-lpddr5-5500mhz-amd-athlon-dual-core-silver-10-8-gb-512-gb-ssd-windows-11-home-copilot-key-thin-light-laptop/p/itm2090a175bd6bc?pid=COMHS3BWWBUEEEWD&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="laptop" data-band="value">
+        <img src="images/img11.webp" alt="ExpertBook P1" loading="lazy">
+        <h3>ExpertBook P1</h3>
+        <p class="price">₹50,990</p>
+        <p>★ 4.4 / 5 · 838 ratings</p>
+        <ul>
+          <li>Intel Core 3 100U</li>
+          <li>8 GB DDR4 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/asus-expertbook-p1-intel-core-3-100u-8-gb-512-gb-ssd-windows-11-home-p1503cvayb-s73384ws-thin-light-laptop/p/itmd6098df77b3b8?pid=COMHQY8BG7AAVSJX&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="laptop" data-band="value">
+        <img src="images/img12.webp" alt="Dell 15" loading="lazy">
+        <h3>Dell 15</h3>
+        <p class="price">₹51,171</p>
+        <p>★ 4.3 / 5 · 406 ratings</p>
+        <ul>
+          <li>AMD Ryzen 5 7520U</li>
+          <li>8 GB LPDDR5 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/dell-15-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-dc15255-d15260-thin-light-laptop/p/itm8f051647982f9?pid=COMHDXXUHGDCHMQX&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="laptop" data-band="premium">
+        <img src="images/img13.webp" alt="Vivobook 15" loading="lazy">
+        <h3>Vivobook 15</h3>
+        <p class="price">₹62,990</p>
+        <p>★ 4.3 / 5 · 2,169 ratings</p>
+        <ul>
+          <li>Intel Core 5 120U</li>
+          <li>16 GB DDR4 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/asus-vivobook-15-2025-i5-14th-gen-mso-2024-m365-basic-backlit-keyboard-intel-core-5-120u-16-gb-512-gb-ssd-windows-11-home-x1504vap-nj2862ws-x1504vap-bq224ws-thin-light-laptop/p/itm774438efecaf0?pid=COMHDG7CFDWVKYMZ&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="laptop" data-band="premium">
+        <img src="images/img14.webp" alt="IdeaPad Slim 3" loading="lazy">
+        <h3>IdeaPad Slim 3</h3>
+        <p class="price">₹74,990</p>
+        <p>★ 4.5 / 5 · 106 ratings</p>
+        <ul>
+          <li>AMD Ryzen 5</li>
+          <li>16 GB LPDDR5 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/lenovo-ideapad-slim-3-1year-adp-amd-ryzen-5-40-16-gb-512-gb-ssd-windows-11-home-15amn8-laptop/p/itm405a5865853c9?pid=COMHHNNZKTNAND2A&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-cat="phone" data-band="premium">
+        <img src="images/img15.webp" alt="Galaxy S25 5G Snapdragon" loading="lazy">
+        <h3>Galaxy S25 5G Snapdragon</h3>
+        <p class="price">₹81,499</p>
+        <p>★ 4.6 / 5 · 26,350 ratings</p>
+        <ul>
+          <li>12 GB RAM · 128 GB storage</li>
+          <li>6.2-inch Full HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-silver-shadow-128-gb/p/itm957543a944c80?pid=MOBHQDMKYG8JCE4R&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+    </div>
+    </section>
+
+    <!-- PHONES: CSS Grid layout -->
+    <section class="page" id="phones">
+    <h2>Phones</h2>
+    <fieldset>
+      <legend>Company</legend>
+      <label><input type="radio" name="phones-brand" checked> All</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-samsung"> Samsung</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-apple"> Apple</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-iqoo"> iQOO</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-redmi"> Redmi</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-oneplus"> OnePlus</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-ai"> Ai+</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-google"> Google</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-motorola"> Motorola</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-poco"> POCO</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-realme"> realme</label>
+      <label><input type="radio" name="phones-brand" id="phones-brand-vivo"> vivo</label>
+    </fieldset>
+    <div class="grid">
+      <article class="card" data-brand="samsung">
+        <img src="images/img04.webp" alt="Galaxy F07" loading="lazy">
+        <h3>Galaxy F07</h3>
+        <p class="price">₹11,999</p>
+        <p>★ 4.2 / 5 · 12,893 ratings</p>
+        <ul>
+          <li>4 GB RAM · 64 GB storage</li>
+          <li>6.7-inch HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/samsung-galaxy-f07-green-64-gb/p/itm351e5b1fba4c1?pid=MOBHQGZQ92HBC3DG&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung">
+        <img src="images/img15.webp" alt="Galaxy S25 5G Snapdragon" loading="lazy">
+        <h3>Galaxy S25 5G Snapdragon</h3>
+        <p class="price">₹81,499</p>
+        <p>★ 4.6 / 5 · 26,350 ratings</p>
+        <ul>
+          <li>12 GB RAM · 128 GB storage</li>
+          <li>6.2-inch Full HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/samsung-galaxy-s25-5g-snapdragon-silver-shadow-128-gb/p/itm957543a944c80?pid=MOBHQDMKYG8JCE4R&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung">
+        <img src="images/img17.jpg" alt="Galaxy S25 Ultra" loading="lazy">
+        <h3>Galaxy S25 Ultra</h3>
+        <p class="price">₹88,685</p>
+        <p>Price for 12GB/256GB</p>
+        <ul>
+          <li>6.9-inch Dynamic AMOLED 2X, 120 Hz</li>
+          <li>Snapdragon 8 Elite for Galaxy · 12 GB RAM · 256 GB base storage</li>
+          <li>5000 mAh · 45 W wired charging · built-in S Pen</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Samsung+Galaxy+S25+Ultra">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung">
+        <img src="images/img18.webp" alt="Galaxy S25 FE" loading="lazy">
+        <h3>Galaxy S25 FE</h3>
+        <p class="price">₹44,999</p>
+        <p>★ 4.5 / 5 · 504 ratings</p>
+        <ul>
+          <li>6.7-inch Dynamic AMOLED 2X, 120 Hz</li>
+          <li>Exynos 2400 · 8 GB RAM · 128 GB base storage</li>
+          <li>4900 mAh · 45 W wired charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Samsung+Galaxy+S25+FE">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung">
+        <img src="images/img19.webp" alt="Galaxy A56 5G" loading="lazy">
+        <h3>Galaxy A56 5G</h3>
+        <p class="price">₹34,179</p>
+        <p>★ 4.4 / 5 · 2,788 ratings</p>
+        <ul>
+          <li>6.7-inch Super AMOLED, 120 Hz</li>
+          <li>Exynos 1580 · 8 GB RAM · 128 GB base storage</li>
+          <li>5000 mAh · 45 W wired charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Samsung+Galaxy+A56+5G">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung">
+        <img src="images/img20.webp" alt="Galaxy A36 5G" loading="lazy">
+        <h3>Galaxy A36 5G</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Snapdragon 4 nm processor</li>
+          <li>Gorilla Glass Victus+</li>
+          <li>Triple rear camera</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Samsung+Galaxy+A36+5G">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img21.jpg" alt="iPhone 17" loading="lazy">
+        <h3>iPhone 17</h3>
+        <p class="price">₹91,200</p>
+        <p>Price for 256GB</p>
+        <ul>
+          <li>6.3-inch Super Retina XDR OLED, 120 Hz</li>
+          <li>Apple A19 chip · 256 GB base storage</li>
+          <li>All-day battery · MagSafe wireless charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+iPhone+17">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img22.jpg" alt="iPhone 17 Pro" loading="lazy">
+        <h3>iPhone 17 Pro</h3>
+        <p class="price">₹1,30,900</p>
+        <p>★ 4.7 / 5 · 6,856 ratings</p>
+        <ul>
+          <li>6.3-inch Super Retina XDR OLED, 120 Hz</li>
+          <li>Apple A19 Pro chip · 256 GB base storage</li>
+          <li>All-day battery · MagSafe wireless charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+iPhone+17+Pro">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img24.jpg" alt="iPhone 17 Pro Max" loading="lazy">
+        <h3>iPhone 17 Pro Max</h3>
+        <p class="price">₹1,45,900</p>
+        <p>Price for 256GB</p>
+        <ul>
+          <li>6.9-inch Super Retina XDR OLED, 120 Hz</li>
+          <li>Apple A19 Pro chip · 256 GB base storage</li>
+          <li>All-day battery · MagSafe wireless charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+iPhone+17+Pro+Max">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img25.jpg" alt="iPhone Air" loading="lazy">
+        <h3>iPhone Air</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>6.5-inch Super Retina XDR OLED, 120 Hz</li>
+          <li>Apple A19 Pro chip · 256 GB base storage</li>
+          <li>Ultra-thin 5.6 mm body · all-day battery</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+iPhone+Air">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img26.jpg" alt="iPhone 16 Pro" loading="lazy">
+        <h3>iPhone 16 Pro</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>6.3-inch Super Retina XDR OLED, 120 Hz ProMotion</li>
+          <li>Apple A18 Pro chip · 128 GB base storage</li>
+          <li>All-day battery · MagSafe wireless charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+iPhone+16+Pro">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img27.jpg" alt="iPhone 16" loading="lazy">
+        <h3>iPhone 16</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>A18 chip · 128 GB base storage</li>
+          <li>6.1-inch Super Retina XDR OLED display</li>
+          <li>48 MP main camera</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+iPhone+16">View listing</a>
+      </article>
+      <article class="card" data-brand="iqoo">
+        <img src="images/img29.webp" alt="iQOO 13" loading="lazy">
+        <h3>iQOO 13</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>6.82-inch 2K LTPO AMOLED, 144 Hz</li>
+          <li>Snapdragon 8 Elite · 12 GB RAM · 256 GB base storage</li>
+          <li>6000 mAh · 120 W fast charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=iQOO+iQOO+13">View listing</a>
+      </article>
+      <article class="card" data-brand="iqoo">
+        <img src="images/img30.webp" alt="iQOO Neo 10" loading="lazy">
+        <h3>iQOO Neo 10</h3>
+        <p class="price">₹39,599</p>
+        <p>★ 4.5 / 5 · 2,245 ratings</p>
+        <ul>
+          <li>6.78-inch 1.5K AMOLED, 144 Hz</li>
+          <li>Snapdragon 8s Gen 4 · 8 GB RAM · 128 GB base storage</li>
+          <li>7000 mAh · 120 W fast charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=iQOO+iQOO+Neo+10">View listing</a>
+      </article>
+      <article class="card" data-brand="iqoo">
+        <img src="images/img31.webp" alt="iQOO Z10" loading="lazy">
+        <h3>iQOO Z10</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>6.77-inch AMOLED, 120 Hz</li>
+          <li>Snapdragon 7s Gen 3 · 8 GB RAM · 128 GB base storage</li>
+          <li>7300 mAh · 90 W fast charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=iQOO+iQOO+Z10">View listing</a>
+      </article>
+      <article class="card" data-brand="redmi">
+        <img src="images/img06.webp" alt="Redmi 15 5G" loading="lazy">
+        <h3>Redmi 15 5G</h3>
+        <p class="price">₹21,940</p>
+        <p>★ 4.3 / 5 · 3,615 ratings</p>
+        <ul>
+          <li>6 GB RAM · 128 GB storage</li>
+          <li>6.9-inch display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/redmi-15-5g-sandy-purple-128-gb/p/itmd7bced8727891?pid=MOBHFH95KX2GA62H&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="redmi">
+        <img src="images/img32.webp" alt="Note 13 Pro+ 5G" loading="lazy">
+        <h3>Note 13 Pro+ 5G</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>200 MP main camera</li>
+          <li>Curved AMOLED display</li>
+          <li>5G support</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Redmi+Note+13+Pro%2B+5G">View listing</a>
+      </article>
+      <article class="card" data-brand="redmi">
+        <img src="images/img33.webp" alt="A4 5G" loading="lazy">
+        <h3>A4 5G</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>4 GB RAM · 128 GB storage</li>
+          <li>6.88-inch display, 120 Hz</li>
+          <li>Snapdragon 4s Gen 2 · 5160 mAh battery</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Redmi+A4+5G">View listing</a>
+      </article>
+      <article class="card" data-brand="oneplus">
+        <img src="images/img09.webp" alt="Nord CE6 Lite" loading="lazy">
+        <h3>Nord CE6 Lite</h3>
+        <p class="price">₹28,723</p>
+        <p>★ 4.3 / 5 · 2,011 ratings</p>
+        <ul>
+          <li>6 GB RAM · 128 GB storage</li>
+          <li>6.72-inch Full HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/oneplus-nord-ce6-lite-vivid-mint-128-gb/p/itm58b0468d235f0?pid=MOBHN8CVXZNTVTKZ&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="oneplus">
+        <img src="images/img34.webp" alt="13R" loading="lazy">
+        <h3>13R</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>12 GB RAM · 256 GB storage</li>
+          <li>6.78-inch AMOLED, 120 Hz</li>
+          <li>Snapdragon 8 Gen 3 · 6000 mAh battery</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=OnePlus+13R">View listing</a>
+      </article>
+      <article class="card" data-brand="ai">
+        <img src="images/img05.webp" alt="Nova 2 5G" loading="lazy">
+        <h3>Nova 2 5G</h3>
+        <p class="price">₹13,999</p>
+        <p>★ 4.2 / 5 · 12,165 ratings</p>
+        <ul>
+          <li>4 GB RAM · 64 GB storage</li>
+          <li>6.745-inch HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/ai-nova-2-5g-purple-64-gb/p/itm07c0f38f44c5c?pid=MOBHKHPYYEJCZCAA&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="google">
+        <img src="images/img35.webp" alt="Pixel 10" loading="lazy">
+        <h3>Pixel 10</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Gemini AI built in</li>
+          <li>Triple rear camera</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Google+Pixel+10">View listing</a>
+      </article>
+      <article class="card" data-brand="motorola">
+        <img src="images/img36.webp" alt="Edge 70 Fusion" loading="lazy">
+        <h3>Edge 70 Fusion</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>50 MP Sony LYT-710 camera</li>
+          <li>7000 mAh silicon-carbon battery</li>
+          <li>Fabric finish back</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Motorola+Edge+70+Fusion">View listing</a>
+      </article>
+      <article class="card" data-brand="poco">
+        <img src="images/img37.webp" alt="X6 5G" loading="lazy">
+        <h3>X6 5G</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Snapdragon 7s Gen 2 processor</li>
+          <li>6.67-inch 120 Hz AMOLED display</li>
+          <li>64 MP main camera with OIS</li>
+          <li>5100 mAh battery · 67 W charging</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=POCO+X6+5G">View listing</a>
+      </article>
+      <article class="card" data-brand="realme">
+        <img src="images/img08.webp" alt="P4x 5G" loading="lazy">
+        <h3>P4x 5G</h3>
+        <p class="price">₹23,999</p>
+        <p>★ 4.3 / 5 · 12,251 ratings</p>
+        <ul>
+          <li>8 GB RAM · 128 GB storage</li>
+          <li>6.72-inch Full HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/realme-p4x-5g-matte-silver-128-gb/p/itm575b1540859e4?pid=MOBHN7A8HYC9BPAU&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="vivo">
+        <img src="images/img07.webp" alt="T5 Lite 5G" loading="lazy">
+        <h3>T5 Lite 5G</h3>
+        <p class="price">₹22,999</p>
+        <p>★ 4.3 / 5 · 11,924 ratings</p>
+        <ul>
+          <li>6 GB RAM · 128 GB storage</li>
+          <li>6.74-inch HD+ display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/vivo-t5-lite-44w-5g-wave-blue-128-gb/p/itm5420c578ec2df?pid=MOBHNDTD57UJUK9Q&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+    </div>
+    </section>
+
+    <!-- LAPTOPS: CSS Grid layout -->
+    <section class="page" id="laptops">
+    <h2>Laptops</h2>
+    <fieldset>
+      <legend>Company</legend>
+      <label><input type="radio" name="laptops-brand" checked> All</label>
+      <label><input type="radio" name="laptops-brand" id="laptops-brand-hp"> HP</label>
+      <label><input type="radio" name="laptops-brand" id="laptops-brand-asus"> ASUS</label>
+      <label><input type="radio" name="laptops-brand" id="laptops-brand-dell"> Dell</label>
+      <label><input type="radio" name="laptops-brand" id="laptops-brand-lenovo"> Lenovo</label>
+      <label><input type="radio" name="laptops-brand" id="laptops-brand-apple"> Apple</label>
+      <label><input type="radio" name="laptops-brand" id="laptops-brand-samsung"> Samsung</label>
+    </fieldset>
+    <div class="grid">
+      <article class="card" data-brand="hp">
+        <img src="images/img10.webp" alt="HP 16 WUXGA" loading="lazy">
+        <h3>HP 16 WUXGA</h3>
+        <p class="price">₹45,490</p>
+        <p>★ 4.8 / 5 · 6 ratings</p>
+        <ul>
+          <li>AMD Athlon Dual Core Silver 10</li>
+          <li>8 GB LPDDR5 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/hp-16-wuxga-2026-lpddr5-5500mhz-amd-athlon-dual-core-silver-10-8-gb-512-gb-ssd-windows-11-home-copilot-key-thin-light-laptop/p/itm2090a175bd6bc?pid=COMHS3BWWBUEEEWD&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="asus">
+        <img src="images/img11.webp" alt="ExpertBook P1" loading="lazy">
+        <h3>ExpertBook P1</h3>
+        <p class="price">₹50,990</p>
+        <p>★ 4.4 / 5 · 838 ratings</p>
+        <ul>
+          <li>Intel Core 3 100U</li>
+          <li>8 GB DDR4 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/asus-expertbook-p1-intel-core-3-100u-8-gb-512-gb-ssd-windows-11-home-p1503cvayb-s73384ws-thin-light-laptop/p/itmd6098df77b3b8?pid=COMHQY8BG7AAVSJX&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="dell">
+        <img src="images/img12.webp" alt="Dell 15" loading="lazy">
+        <h3>Dell 15</h3>
+        <p class="price">₹51,171</p>
+        <p>★ 4.3 / 5 · 406 ratings</p>
+        <ul>
+          <li>AMD Ryzen 5 7520U</li>
+          <li>8 GB LPDDR5 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/dell-15-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-dc15255-d15260-thin-light-laptop/p/itm8f051647982f9?pid=COMHDXXUHGDCHMQX&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="dell">
+        <img src="images/img38.webp" alt="Dell 14" loading="lazy">
+        <h3>Dell 14</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Intel Core Ultra 5 processor</li>
+          <li>Intel Graphics · Windows 11 Home</li>
+          <li>Light body, 1.54 kg</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Dell+Dell+14">View listing</a>
+      </article>
+      <article class="card" data-brand="asus">
+        <img src="images/img13.webp" alt="Vivobook 15" loading="lazy">
+        <h3>Vivobook 15</h3>
+        <p class="price">₹62,990</p>
+        <p>★ 4.3 / 5 · 2,169 ratings</p>
+        <ul>
+          <li>Intel Core 5 120U</li>
+          <li>16 GB DDR4 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/asus-vivobook-15-2025-i5-14th-gen-mso-2024-m365-basic-backlit-keyboard-intel-core-5-120u-16-gb-512-gb-ssd-windows-11-home-x1504vap-nj2862ws-x1504vap-bq224ws-thin-light-laptop/p/itm774438efecaf0?pid=COMHDG7CFDWVKYMZ&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="asus">
+        <img src="images/img39.webp" alt="Vivobook S 14" loading="lazy">
+        <h3>Vivobook S 14</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>AMD Ryzen 5 (200 series)</li>
+          <li>Lightweight metallic design</li>
+          <li>Up to 20 hours battery (maker claim)</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=ASUS+Vivobook+S+14">View listing</a>
+      </article>
+      <article class="card" data-brand="lenovo">
+        <img src="images/img14.webp" alt="IdeaPad Slim 3" loading="lazy">
+        <h3>IdeaPad Slim 3</h3>
+        <p class="price">₹74,990</p>
+        <p>★ 4.5 / 5 · 106 ratings</p>
+        <ul>
+          <li>AMD Ryzen 5</li>
+          <li>16 GB LPDDR5 RAM · 512 GB SSD</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/lenovo-ideapad-slim-3-1year-adp-amd-ryzen-5-40-16-gb-512-gb-ssd-windows-11-home-15amn8-laptop/p/itm405a5865853c9?pid=COMHHNNZKTNAND2A&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img40.webp" alt="MacBook Neo" loading="lazy">
+        <h3>MacBook Neo</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Apple A18 Pro chip</li>
+          <li>13-inch Liquid Retina display</li>
+          <li>USB-C power adapter and cable in the box</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+MacBook+Neo">View listing</a>
+      </article>
+      <article class="card" data-brand="asus">
+        <img src="images/img41.webp" alt="TUF Gaming A15" loading="lazy">
+        <h3>TUF Gaming A15</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>AMD Ryzen 7 170 · NVIDIA RTX 3050 4 GB</li>
+          <li>15.6-inch Full HD, 144 Hz</li>
+          <li>16 GB RAM · 512 GB SSD</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=ASUS+TUF+Gaming+A15">View listing</a>
+      </article>
+      <article class="card" data-brand="hp">
+        <img src="images/img42.webp" alt="Pavilion 15" loading="lazy">
+        <h3>Pavilion 15</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Intel Core i5 or AMD Ryzen 5</li>
+          <li>8–16 GB RAM · 512 GB SSD</li>
+          <li>15.6-inch Full HD display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=HP+Pavilion+15">View listing</a>
+      </article>
+      <article class="card" data-brand="hp">
+        <img src="images/img43.webp" alt="Chromebook 14" loading="lazy">
+        <h3>Chromebook 14</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>MediaTek Kompanio 540 processor</li>
+          <li>14-inch HD display</li>
+          <li>Type-C GaN adapter · up to 17.5 hours battery</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=HP+Chromebook+14">View listing</a>
+      </article>
+      <article class="card" data-brand="hp">
+        <img src="images/img44.webp" alt="Victus 15" loading="lazy">
+        <h3>Victus 15</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Intel Core i5 or AMD Ryzen 5</li>
+          <li>NVIDIA GeForce RTX graphics</li>
+          <li>15.6-inch Full HD display</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=HP+Victus+15">View listing</a>
+      </article>
+      <article class="card" data-brand="dell">
+        <img src="images/img45.webp" alt="Alienware 15" loading="lazy">
+        <h3>Alienware 15</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>AMD Ryzen 7 · NVIDIA RTX 3050</li>
+          <li>15.3-inch WUXGA, 165 Hz</li>
+          <li>Windows 11 Home</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Dell+Alienware+15">View listing</a>
+      </article>
+      <article class="card" data-brand="asus">
+        <img src="images/img46.webp" alt="Zenbook (Snapdragon X)" loading="lazy">
+        <h3>Zenbook (Snapdragon X)</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Snapdragon X processor</li>
+          <li>OLED display</li>
+          <li>Copilot+ PC</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=ASUS+Zenbook+Snapdragon+X">View listing</a>
+      </article>
+      <article class="card" data-brand="lenovo">
+        <img src="images/img47.webp" alt="Yoga Slim 7" loading="lazy">
+        <h3>Yoga Slim 7</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Intel Core Ultra or AMD Ryzen</li>
+          <li>Thin metal body</li>
+          <li>OLED display on many variants</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Lenovo+Yoga+Slim+7">View listing</a>
+      </article>
+      <article class="card" data-brand="apple">
+        <img src="images/img48.webp" alt="MacBook Pro 14-inch (M5)" loading="lazy">
+        <h3>MacBook Pro 14-inch (M5)</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Apple M5 chip</li>
+          <li>14.2-inch Liquid Retina XDR display</li>
+          <li>16 GB unified memory or more</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+MacBook+Pro+14-inch+M5">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung">
+        <img src="images/img49.webp" alt="Galaxy Book4" loading="lazy">
+        <h3>Galaxy Book4</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Intel Core i7 processor</li>
+          <li>Full-size keyboard with number pad</li>
+          <li>Slim grey body</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Samsung+Galaxy+Book4">View listing</a>
+      </article>
+    </div>
+    </section>
+
+    <!-- GADGETS: CSS Grid layout -->
+    <section class="page" id="gadgets">
+    <h2>Gadgets</h2>
+    <fieldset>
+      <legend>Company</legend>
+      <label><input type="radio" name="gadgets-brand" checked> All</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-truke"> truke</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-number"> Number</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-goboult"> GOBOULT</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-apple"> Apple</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-samsung"> Samsung</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-amazfit"> Amazfit</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-boat"> boAt</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-sony"> Sony</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-realme"> realme</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-oneplus"> OnePlus</label>
+      <label><input type="radio" name="gadgets-brand" id="gadgets-brand-jbl"> JBL</label>
+    </fieldset>
+    <fieldset>
+      <legend>Type</legend>
+      <label><input type="radio" name="gadgets-type" checked> All</label>
+      <label><input type="radio" name="gadgets-type" id="gadgets-type-earbuds"> Earbuds</label>
+      <label><input type="radio" name="gadgets-type" id="gadgets-type-smartwatches"> Smartwatches</label>
+      <label><input type="radio" name="gadgets-type" id="gadgets-type-wired-earphones"> Wired earphones</label>
+      <label><input type="radio" name="gadgets-type" id="gadgets-type-smartwatch"> Smartwatch</label>
+      <label><input type="radio" name="gadgets-type" id="gadgets-type-wired"> Wired</label>
+    </fieldset>
+    <div class="grid">
+      <article class="card" data-brand="truke" data-type="earbuds">
+        <img src="images/img01.jpg" alt="Buds Elite V2 TWS" loading="lazy">
+        <h3>Buds Elite V2 TWS</h3>
+        <p class="price">₹599</p>
+        <p>★ 3.9 / 5 · 3,330 ratings</p>
+        <ul>
+          <li>Advertised 70-hour battery life</li>
+          <li>13 mm driver and dual-mic ENC</li>
+          <li>Bluetooth version 5.4</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/truke-buds-elite-v2-tws-w-70h-battery-13mm-driver-dual-mic-enc-fast-charge-bt-6-0-bluetooth/p/itmd632ff78a2c32?pid=ACCHKHRKMTE4ZEYT&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="number" data-type="earbuds">
+        <img src="images/img02.jpg" alt="Super Buds Pro GT99" loading="lazy">
+        <h3>Super Buds Pro GT99</h3>
+        <p class="price">₹899</p>
+        <p>★ 4.0 / 5 · 38,060 ratings</p>
+        <ul>
+          <li>Advertised 70-hour battery life</li>
+          <li>Dual pairing and four-mic ENC</li>
+          <li>Advertised 35 ms low-latency mode</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/number-super-buds-pro-gt99-earbuds-70h-battery-dual-pairing-4-mic-enc-35ms-latency-bluetooth/p/itm8a492a1ca023d?pid=ACCGRZSFXMYJVRZY&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="goboult" data-type="earbuds">
+        <img src="images/img03.jpg" alt="Mustang Dyno" loading="lazy">
+        <h3>Mustang Dyno</h3>
+        <p class="price">₹1,299</p>
+        <p>★ 4.1 / 5 · 2,16,438 ratings</p>
+        <ul>
+          <li>Bluetooth version 5.4</li>
+          <li>Advertised 60-hour battery life</li>
+          <li>Dual pairing and four-mic ENC</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/goboult-mustang-dyno-60hrs-dual-pairing-app-support-4-mic-enc-5-4v-bluetooth/p/itm768722b141de7?pid=ACCH949VEY3FGK2D&amp;marketplace=FLIPKART">View listing</a>
+      </article>
+      <article class="card" data-brand="apple" data-type="smartwatches">
+        <img src="images/img50.jpg" alt="Watch SE (2nd generation)" loading="lazy">
+        <h3>Watch SE (2nd generation)</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Heart-rate, sleep and fall detection</li>
+          <li>GPS and cellular options</li>
+          <li>Works with iPhone only</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Apple+Watch+SE+%282nd+generation%29">View listing</a>
+      </article>
+      <article class="card" data-brand="samsung" data-type="smartwatches">
+        <img src="images/img51.jpg" alt="Galaxy Watch7" loading="lazy">
+        <h3>Galaxy Watch7</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>1.5-inch AMOLED display (44 mm)</li>
+          <li>Wear OS · heart-rate and sleep tracking</li>
+          <li>GPS · works with Android phones</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Samsung+Galaxy+Watch7">View listing</a>
+      </article>
+      <article class="card" data-brand="amazfit" data-type="smartwatches">
+        <img src="images/img52.jpg" alt="Bip 5" loading="lazy">
+        <h3>Bip 5</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>1.91-inch display · Bluetooth calling</li>
+          <li>Built-in GPS</li>
+          <li>Up to 10 days battery (typical use)</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Amazfit+Bip+5">View listing</a>
+      </article>
+      <article class="card" data-brand="boat" data-type="wired-earphones">
+        <img src="images/img53.jpg" alt="BassHeads 100" loading="lazy">
+        <h3>BassHeads 100</h3>
+        <p class="price">₹549</p>
+        <p>★ 4.3 / 5 · 14,89,062 ratings</p>
+        <ul>
+          <li>10 mm dynamic drivers</li>
+          <li>3.5 mm jack · in-line microphone</li>
+          <li>Wired in-ear earphones</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=boAt+BassHeads+100">View listing</a>
+      </article>
+      <article class="card" data-brand="sony" data-type="wired-earphones">
+        <img src="images/img54.jpg" alt="MDR-EX15AP" loading="lazy">
+        <h3>MDR-EX15AP</h3>
+        <p class="price">₹699</p>
+        <p>★ 3.8 / 5 · 4,722 ratings</p>
+        <ul>
+          <li>9 mm neodymium drivers</li>
+          <li>3.5 mm jack · in-line microphone</li>
+          <li>Wired in-ear earphones</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=Sony+MDR-EX15AP">View listing</a>
+      </article>
+      <article class="card" data-brand="boat" data-type="earbuds">
+        <img src="images/img55.jpg" alt="Airdopes 141" loading="lazy">
+        <h3>Airdopes 141</h3>
+        <p class="price">₹999</p>
+        <ul>
+          <li>Up to 42 hours total playback</li>
+          <li>ENx technology for calls</li>
+          <li>IPX4 water resistance</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=boAt+Airdopes+141">View listing</a>
+      </article>
+      <article class="card" data-brand="realme" data-type="earbuds">
+        <img src="images/img57.jpg" alt="Buds T110" loading="lazy">
+        <h3>Buds T110</h3>
+        <p class="price">₹1,299</p>
+        <p>★ 4.2 / 5 · 4,99,917 ratings</p>
+        <ul>
+          <li>10 mm drivers</li>
+          <li>Up to 38 hours total playback</li>
+          <li>AI noise reduction for calls</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=realme+Buds+T110">View listing</a>
+      </article>
+      <article class="card" data-brand="oneplus" data-type="smartwatch">
+        <img src="images/img58.jpg" alt="Watch 2R" loading="lazy">
+        <h3>Watch 2R</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>Wear OS by Google</li>
+          <li>1.43-inch AMOLED display</li>
+          <li>Dual-frequency GPS</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=OnePlus+Watch+2R">View listing</a>
+      </article>
+      <article class="card" data-brand="boat" data-type="wired-earphones">
+        <img src="images/img59.jpg" alt="BassHeads 225" loading="lazy">
+        <h3>BassHeads 225</h3>
+        <p class="price">See current price on Flipkart</p>
+        <ul>
+          <li>10 mm drivers</li>
+          <li>3.5 mm jack with mic</li>
+          <li>Flat, tangle-resistant cable</li>
+        </ul>
+        <a class="btn" href="https://www.flipkart.com/search?q=boAt+BassHeads+225">View listing</a>
+      </article>
+      <article class="card" data-brand="jbl" data-type="wired">
+        <img src="images/img60.jpg" alt="JBL Type-C Wired Earphones" loading="lazy">
+        <h3>JBL Type-C Wired Earphones</h3>
+        <p class="price">Price not listed</p>
+        <ul>
+          <li>Pure Bass Sound and Hi-Res Audio</li>
+          <li>Type-C connector, 3 preset EQs</li>
+          <li>3-button remote with microphone</li>
+        </ul>
+      </article>
+      <article class="card" data-brand="oneplus" data-type="earbuds">
+        <img src="images/img61.jpg" alt="OnePlus Buds Pro 3" loading="lazy">
+        <h3>OnePlus Buds Pro 3</h3>
+        <p class="price">Price not listed</p>
+        <ul>
+          <li>Co-created with Dynaudio</li>
+        </ul>
+      </article>
+    </div>
+    </section>
+
+    <!-- COMPARE: HTML tables -->
+    <section class="page" id="compare">
+    <h2>Compare products</h2>
+    <div class="scroll">
+<table><thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img15.webp"/>Samsung Galaxy S25 5G Snapdragon</th><th scope="col"><img alt="" src="images/img08.webp"/>realme P4x 5G</th></tr>
+</thead><tbody><tr><th scope="row">Price</th><td>₹81,499</td><td>₹23,999</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.6 / 5 (26,350 ratings)</td><td>4.3 / 5 (12,251 ratings)</td></tr>
+<tr><th scope="row">RAM</th><td>12 GB</td><td>8 GB</td></tr>
+<tr><th scope="row">Storage</th><td>128 GB</td><td>128 GB</td></tr>
+<tr><th scope="row">Display</th><td>6.2-inch Full HD+</td><td>6.72-inch Full HD+</td></tr>
+</tbody></table>
+    </div>
+    <div class="scroll">
+<table><thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img04.webp"/>Samsung Galaxy F07</th><th scope="col"><img alt="" src="images/img05.webp"/>Ai+ Nova 2 5G</th></tr>
+</thead><tbody><tr><th scope="row">Price</th><td>₹11,999</td><td>₹13,999</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.2 / 5 (12,893 ratings)</td><td>4.2 / 5 (12,165 ratings)</td></tr>
+<tr><th scope="row">RAM</th><td>4 GB</td><td>4 GB</td></tr>
+<tr><th scope="row">Storage</th><td>64 GB</td><td>64 GB</td></tr>
+<tr><th scope="row">Display</th><td>6.7-inch HD+</td><td>6.745-inch HD+</td></tr>
+</tbody></table>
+    </div>
+    <div class="scroll">
+<table><thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img07.webp"/>vivo T5 Lite 5G</th><th scope="col"><img alt="" src="images/img08.webp"/>realme P4x 5G</th></tr>
+</thead><tbody><tr><th scope="row">Price</th><td>₹22,999</td><td>₹23,999</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.3 / 5 (11,924 ratings)</td><td>4.3 / 5 (12,251 ratings)</td></tr>
+<tr><th scope="row">RAM</th><td>6 GB</td><td>8 GB</td></tr>
+<tr><th scope="row">Storage</th><td>128 GB</td><td>128 GB</td></tr>
+<tr><th scope="row">Display</th><td>6.74-inch HD+</td><td>6.72-inch Full HD+</td></tr>
+</tbody></table>
+    </div>
+    <div class="scroll">
+<table><thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img06.webp"/>Redmi 15 5G</th><th scope="col"><img alt="" src="images/img08.webp"/>realme P4x 5G</th></tr>
+</thead><tbody><tr><th scope="row">Price</th><td>₹21,940</td><td>₹23,999</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.3 / 5 (3,615 ratings)</td><td>4.3 / 5 (12,251 ratings)</td></tr>
+<tr><th scope="row">RAM</th><td>6 GB</td><td>8 GB</td></tr>
+<tr><th scope="row">Storage</th><td>128 GB</td><td>128 GB</td></tr>
+<tr><th scope="row">Display</th><td>6.9-inch</td><td>6.72-inch Full HD+</td></tr>
+</tbody></table>
+    </div>
+    <div class="scroll">
+<table><thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img09.webp"/>OnePlus Nord CE6 Lite</th><th scope="col"><img alt="" src="images/img07.webp"/>vivo T5 Lite 5G</th></tr>
+</thead><tbody><tr><th scope="row">Price</th><td>₹28,723</td><td>₹22,999</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.3 / 5 (2,011 ratings)</td><td>4.3 / 5 (11,924 ratings)</td></tr>
+<tr><th scope="row">RAM</th><td>6 GB</td><td>6 GB</td></tr>
+<tr><th scope="row">Storage</th><td>128 GB</td><td>128 GB</td></tr>
+<tr><th scope="row">Display</th><td>6.72-inch Full HD+</td><td>6.74-inch HD+</td></tr>
+</tbody></table>
+    </div>
+    <div class="scroll">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img12.webp"/>Dell 15</th><th scope="col"><img alt="" src="images/img13.webp"/>ASUS Vivobook 15</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Price</th><td>₹51,171</td><td>₹62,990</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.3 / 5 (406 ratings)</td><td>4.3 / 5 (2,169 ratings)</td></tr>
+<tr><th scope="row">Processor</th><td>AMD Ryzen 5 7520U</td><td>Intel Core 5 120U</td></tr>
+<tr><th scope="row">RAM</th><td>8 GB LPDDR5</td><td>16 GB DDR4</td></tr>
+<tr><th scope="row">Storage and OS</th><td>512 GB SSD; Windows 11 Home</td><td>512 GB SSD; Windows 11 Home</td></tr>
+</tbody>
+</table>
+    </div>
+    <div class="scroll">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img10.webp"/>HP 16</th><th scope="col"><img alt="" src="images/img12.webp"/>Dell 15</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Price</th><td>₹45,490</td><td>₹51,171</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.8 / 5 (6 ratings)</td><td>4.3 / 5 (406 ratings)</td></tr>
+<tr><th scope="row">Processor</th><td>AMD Athlon Dual Core Silver 10</td><td>AMD Ryzen 5 7520U</td></tr>
+<tr><th scope="row">RAM</th><td>8 GB LPDDR5</td><td>8 GB LPDDR5</td></tr>
+<tr><th scope="row">Storage and OS</th><td>512 GB SSD; Windows 11 Home</td><td>512 GB SSD; Windows 11 Home</td></tr>
+</tbody>
+</table>
+    </div>
+    <div class="scroll">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img14.webp"/>Lenovo IdeaPad Slim 3</th><th scope="col"><img alt="" src="images/img11.webp"/>ASUS ExpertBook P1</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Price</th><td>₹74,990</td><td>₹50,990</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.5 / 5 (106 ratings)</td><td>4.4 / 5 (838 ratings)</td></tr>
+<tr><th scope="row">Processor</th><td>AMD Ryzen 5</td><td>Intel Core 3 100U</td></tr>
+<tr><th scope="row">RAM</th><td>16 GB LPDDR5</td><td>8 GB DDR4</td></tr>
+<tr><th scope="row">Storage and OS</th><td>512 GB SSD; Windows 11 Home</td><td>512 GB SSD; Windows 11 Home</td></tr>
+</tbody>
+</table>
+    </div>
+    <div class="scroll">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img03.jpg"/>GOBOULT Mustang Dyno</th><th scope="col"><img alt="" src="images/img02.jpg"/>Number Super Buds Pro GT99</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Price</th><td>₹1,299</td><td>₹899</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.1 / 5 (2,16,438 ratings)</td><td>4.0 / 5 (38,060 ratings)</td></tr>
+<tr><th scope="row">Advertised battery life</th><td>60 hours</td><td>70 hours</td></tr>
+<tr><th scope="row">Listed features</th><td>Bluetooth 5.4, dual pairing, four-mic ENC</td><td>Dual pairing, four-mic ENC, 35 ms low-latency mode</td></tr>
+</tbody>
+</table>
+    </div>
+    <div class="scroll">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col"><img alt="" src="images/img02.jpg"/>Number Super Buds Pro GT99</th><th scope="col"><img alt="" src="images/img01.jpg"/>truke Buds Elite V2</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Price</th><td>₹899</td><td>₹599</td></tr>
+<tr><th scope="row">Customer rating</th><td>4.0 / 5 (38,060 ratings)</td><td>3.9 / 5 (3,330 ratings)</td></tr>
+<tr><th scope="row">Advertised battery life</th><td>70 hours</td><td>70 hours</td></tr>
+<tr><th scope="row">Listed features</th><td>Four-mic ENC, low-latency mode</td><td>13 mm driver, dual-mic ENC, Bluetooth 5.4</td></tr>
+</tbody>
+</table>
+    </div>
+    </section>
+
+    <!-- BUYING GUIDE: headings, paragraphs and lists -->
+    <section class="page" id="guide">
+      <h2>Simple buying guide</h2>
+      <p>A few practical checks can help you choose a device that fits your needs and budget.</p>
+      <h3>Before you choose</h3>
+      <ul>
+<li><strong>Set a budget.</strong> Decide your comfortable price range before comparing products.</li>
+<li><strong>Compare the details you use.</strong> For phones, check storage, battery, screen, and camera needs. For laptops, check processor, memory, storage, screen, and operating system.</li>
+<li><strong>Read more than the star score.</strong> Check the number of ratings and read recent reviews on the seller's page. A high score from very few ratings is less evidence than a score from many ratings.</li>
+<li><strong>Check the exact model.</strong> Similar model names can have different memory, storage, or features.</li>
+<li><strong>Confirm the final cost.</strong> Check delivery, payment offers, warranty, and return terms on the retailer's page.</li>
+<li><strong>Verify before paying.</strong> Prices and availability can change after this comparison page was updated.</li>
+</ul>
+    </section>
+
+    <!-- ABOUT: headings, paragraphs and lists -->
+    <section class="page" id="about">
+      <h2>About this website</h2>
+      <p>Phonebook Mobiles brings phones, laptops and gadgets together, so you can shop smarter.</p>
+      <h3>Where the listing details come from</h3>
+      <p>Product details are based on Flipkart listings. Prices may change, so check the listing before buying.</p>
+      <p>Customer review text is not copied here; use the linked retailer pages to read the full reviews. This website is not affiliated with or endorsed by Flipkart or the product brands.</p>
+    </section>
+
+    <!-- CONTACT: headings, paragraphs and lists -->
+    <section class="page" id="contact">
+      <h2>Visit our shop</h2>
+      <p>Stop by Phonebook Mobiles at our Pune location.</p>
+      <p>Your local destination</p>
+      <h3>Phonebook Mobiles</h3>
+      <address>
+            Viraj Complex, Zeal Chowk<br/>
+            Mokarwadi, Narhe<br/>
+            Pune, Maharashtra 413101
+          </address>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Phonebook Mobiles. Prices may change.</p>
+  </footer>
+</body>
+</html>

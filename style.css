@@ -1,0 +1,129 @@
+/* 1. CSS variables: one place for all colours */
+:root {
+  --page: #0a1628;
+  --bar: #0f213d;
+  --card: #12233f;
+  --accent: #2f66c8;
+  --text: #e6edf7;
+}
+
+/* 2. Element selectors and box model */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.5; background: var(--page); color: var(--text); }
+main { max-width: 1100px; margin: auto; padding: 16px; }
+a { color: #7fb0ff; }
+
+/* 3. Flexbox and sticky position: header */
+header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: var(--bar); }
+.brand { font-size: 20px; font-weight: bold; color: var(--text); text-decoration: none; }
+
+/* 4. Drop-down menu */
+details { position: relative; }
+summary { cursor: pointer; padding: 8px 14px; border: 1px solid var(--accent); border-radius: 8px; list-style: none; }
+nav { position: absolute; right: 0; width: 180px; padding: 8px; background: var(--card); border-radius: 8px; }
+nav a { display: block; padding: 8px; text-decoration: none; }
+nav a:hover { background: var(--accent); color: white; }
+
+/* 5. :target selector: show one page at a time */
+.page { display: none; scroll-margin-top: 80px; }
+.page:target, #home { display: block; }
+body:has(.page:target:not(#home)) #home { display: none; }
+
+/* 6. Home banner */
+.hero { padding: 24px; background: var(--bar); border-radius: 12px; }
+
+/* 7. Filter buttons */
+fieldset { display: flex; flex-wrap: wrap; gap: 8px; border: 0; padding: 0; margin: 16px 0; }
+label { padding: 6px 12px; background: var(--card); border-radius: 8px; cursor: pointer; }
+label:has(:checked) { background: var(--accent); }
+
+/* 8. CSS Grid: responsive product cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.card { background: var(--card); border-radius: 12px; padding: 14px; transition: transform 0.2s; }
+.card:hover { transform: translateY(-4px); }
+.card img { width: 100%; height: 200px; object-fit: contain; background: white; border-radius: 8px; }
+.price { font-size: 22px; font-weight: bold; margin: 4px 0; }
+.btn { display: inline-block; padding: 8px 14px; background: var(--accent); color: white; border-radius: 8px; text-decoration: none; }
+
+/* 9. Tables */
+.scroll { overflow-x: auto; margin-bottom: 24px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #263c63; padding: 8px; text-align: left; }
+th img, td img { display: block; width: 90px; background: white; }
+footer { text-align: center; padding: 16px; background: var(--bar); }
+
+/* 10. :has() selector: filtering without JavaScript */
+#home:has(#home-cat-phone:checked) .card:not([data-cat="phone"]) { display: none; }
+#home:has(#home-cat-laptop:checked) .card:not([data-cat="laptop"]) { display: none; }
+#home:has(#home-cat-gadget:checked) .card:not([data-cat="gadget"]) { display: none; }
+#home:has(#home-band-budget:checked) .card:not([data-band="budget"]) { display: none; }
+#home:has(#home-band-value:checked) .card:not([data-band="value"]) { display: none; }
+#home:has(#home-band-premium:checked) .card:not([data-band="premium"]) { display: none; }
+#phones:has(#phones-brand-samsung:checked) .card:not([data-brand="samsung"]) { display: none; }
+#phones:has(#phones-brand-apple:checked) .card:not([data-brand="apple"]) { display: none; }
+#phones:has(#phones-brand-iqoo:checked) .card:not([data-brand="iqoo"]) { display: none; }
+#phones:has(#phones-brand-redmi:checked) .card:not([data-brand="redmi"]) { display: none; }
+#phones:has(#phones-brand-oneplus:checked) .card:not([data-brand="oneplus"]) { display: none; }
+#phones:has(#phones-brand-ai:checked) .card:not([data-brand="ai"]) { display: none; }
+#phones:has(#phones-brand-google:checked) .card:not([data-brand="google"]) { display: none; }
+#phones:has(#phones-brand-motorola:checked) .card:not([data-brand="motorola"]) { display: none; }
+#phones:has(#phones-brand-poco:checked) .card:not([data-brand="poco"]) { display: none; }
+#phones:has(#phones-brand-realme:checked) .card:not([data-brand="realme"]) { display: none; }
+#phones:has(#phones-brand-vivo:checked) .card:not([data-brand="vivo"]) { display: none; }
+#laptops:has(#laptops-brand-hp:checked) .card:not([data-brand="hp"]) { display: none; }
+#laptops:has(#laptops-brand-asus:checked) .card:not([data-brand="asus"]) { display: none; }
+#laptops:has(#laptops-brand-dell:checked) .card:not([data-brand="dell"]) { display: none; }
+#laptops:has(#laptops-brand-lenovo:checked) .card:not([data-brand="lenovo"]) { display: none; }
+#laptops:has(#laptops-brand-apple:checked) .card:not([data-brand="apple"]) { display: none; }
+#laptops:has(#laptops-brand-samsung:checked) .card:not([data-brand="samsung"]) { display: none; }
+#gadgets:has(#gadgets-brand-truke:checked) .card:not([data-brand="truke"]) { display: none; }
+#gadgets:has(#gadgets-brand-number:checked) .card:not([data-brand="number"]) { display: none; }
+#gadgets:has(#gadgets-brand-goboult:checked) .card:not([data-brand="goboult"]) { display: none; }
+#gadgets:has(#gadgets-brand-apple:checked) .card:not([data-brand="apple"]) { display: none; }
+#gadgets:has(#gadgets-brand-samsung:checked) .card:not([data-brand="samsung"]) { display: none; }
+#gadgets:has(#gadgets-brand-amazfit:checked) .card:not([data-brand="amazfit"]) { display: none; }
+#gadgets:has(#gadgets-brand-boat:checked) .card:not([data-brand="boat"]) { display: none; }
+#gadgets:has(#gadgets-brand-sony:checked) .card:not([data-brand="sony"]) { display: none; }
+#gadgets:has(#gadgets-brand-realme:checked) .card:not([data-brand="realme"]) { display: none; }
+#gadgets:has(#gadgets-brand-oneplus:checked) .card:not([data-brand="oneplus"]) { display: none; }
+#gadgets:has(#gadgets-brand-jbl:checked) .card:not([data-brand="jbl"]) { display: none; }
+#gadgets:has(#gadgets-type-earbuds:checked) .card:not([data-type="earbuds"]) { display: none; }
+#gadgets:has(#gadgets-type-smartwatches:checked) .card:not([data-type="smartwatches"]) { display: none; }
+#gadgets:has(#gadgets-type-wired-earphones:checked) .card:not([data-type="wired-earphones"]) { display: none; }
+#gadgets:has(#gadgets-type-smartwatch:checked) .card:not([data-type="smartwatch"]) { display: none; }
+#gadgets:has(#gadgets-type-wired:checked) .card:not([data-type="wired"]) { display: none; }
+
+/* Shared styles for the separate Products, Compare, and Information pages */
+.container { width: min(100% - 32px, 1100px); margin: 0 auto; }
+.filter-bar { display: grid; gap: 12px; margin: 16px 0 24px; }
+.offers { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pill {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+}
+.pill:hover { background: var(--accent); color: white; }
+.filter-bar input {
+  width: min(360px, 100%);
+  padding: 8px 10px;
+  border: 1px solid #263c63;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+.filter-bar select {
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #263c63;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+.card[hidden] { display: none; }
+.table-wrap { overflow-x: auto; }
+address { margin-bottom: 12px; font-style: normal; }

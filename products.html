@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse sample phones, laptops, and gadgets at PhoneBook Mobiles.">
+  <title>PhoneBook Mobiles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PhoneBook Mobiles</h1>
+      <details>
+        <summary>Menu</summary>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="compare.html">Compare</a>
+          <a href="info.html">Information</a>
+        </nav>
+      </details>
+    </header>
+
+    <main>
+      <section class="filter-bar" aria-label="Product filters">
+        <div class="offers">
+          <a class="pill" href="#phones">Phones</a>
+          <a class="pill" href="#laptops">Laptops</a>
+          <a class="pill" href="#gadgets">Gadgets</a>
+        </div>
+        <div class="offers">
+          <input type="search" id="searchBox" placeholder="Search product, company, or type..." aria-label="Search products">
+          <select id="brandFilter" aria-label="Filter by company">
+            <option value="">All companies</option>
+            <option value="Apple">Apple</option>
+            <option value="Samsung">Samsung</option>
+            <option value="Redmi">Redmi</option>
+            <option value="HP">HP</option>
+            <option value="Lenovo">Lenovo</option>
+            <option value="boAt">boAt</option>
+            <option value="Noise">Noise</option>
+            <option value="Sony">Sony</option>
+          </select>
+          <select id="typeFilter" aria-label="Filter by type">
+            <option value="">All types</option>
+            <option value="Flagship">Flagship</option>
+            <option value="Mid-range">Mid-range</option>
+            <option value="Budget">Budget</option>
+            <option value="Student">Student</option>
+            <option value="Gaming">Gaming</option>
+            <option value="Ultrabook">Ultrabook</option>
+            <option value="Earbuds">Earbuds</option>
+            <option value="Smartwatch">Smartwatch</option>
+            <option value="Earphones">Earphones</option>
+          </select>
+        </div>
+      </section>
+
+      <section id="phones">
+        <h2>Phones</h2>
+        <div class="grid">
+          <article class="card" data-category="phones" data-brand="Apple" data-type="Flagship">
+            <img src="images/img27.jpg" alt="iPhone 16">
+            <h3>iPhone 16</h3>
+            <p class="price">₹79,900 · ★★★★★ (4.8)</p>
+            <p>Apple · Flagship · 48 MP camera</p>
+            <a class="btn" href="compare.html#phones">Compare</a>
+          </article>
+          <article class="card" data-category="phones" data-brand="Samsung" data-type="Mid-range">
+            <img src="images/img19.webp" alt="Samsung Galaxy A56 5G">
+            <h3>Galaxy A55</h3>
+            <p class="price">₹39,999 · ★★★★☆ (4.4)</p>
+            <p>Samsung · Mid-range · 5G display</p>
+            <a class="btn" href="compare.html#phones">Compare</a>
+          </article>
+          <article class="card" data-category="phones" data-brand="Redmi" data-type="Budget">
+            <img src="images/img06.webp" alt="Redmi 15 5G">
+            <h3>Redmi Note 14</h3>
+            <p class="price">₹17,999 · ★★★★☆ (4.2)</p>
+            <p>Redmi · Budget · 108 MP camera</p>
+            <a class="btn" href="compare.html#phones">Compare</a>
+          </article>
+        </div>
+      </section>
+      <section id="laptops">
+        <h2>Laptops</h2>
+        <div class="grid">
+          <article class="card" data-category="laptops" data-brand="HP" data-type="Student">
+            <img src="images/img42.webp" alt="HP Pavilion laptop">
+            <h3>HP Pavilion 14</h3>
+            <p class="price">₹54,990 · ★★★★☆ (4.3)</p>
+            <p>HP · Student · 16 GB RAM</p>
+            <a class="btn" href="compare.html#laptops">Compare</a>
+          </article>
+          <article class="card" data-category="laptops" data-brand="Lenovo" data-type="Gaming">
+            <img src="images/img14.webp" alt="Lenovo laptop">
+            <h3>Lenovo Legion 5</h3>
+            <p class="price">₹89,990 · ★★★★★ (4.6)</p>
+            <p>Lenovo · Gaming · RTX graphics</p>
+            <a class="btn" href="compare.html#laptops">Compare</a>
+          </article>
+          <article class="card" data-category="laptops" data-brand="Apple" data-type="Ultrabook">
+            <img src="images/img48.webp" alt="MacBook Pro laptop">
+            <h3>MacBook Air</h3>
+            <p class="price">₹99,900 · ★★★★★ (4.7)</p>
+            <p>Apple · Ultrabook · M-series chip</p>
+            <a class="btn" href="compare.html#laptops">Compare</a>
+          </article>
+        </div>
+      </section>
+      <section id="gadgets">
+        <h2>Gadgets</h2>
+        <div class="grid">
+          <article class="card" data-category="gadgets" data-brand="boAt" data-type="Earbuds">
+            <img src="images/img55.jpg" alt="boAt wireless earbuds">
+            <h3>boAt Airdopes</h3>
+            <p class="price">₹1,499 · ★★★★☆ (4.1)</p>
+            <p>boAt · Earbuds · 30-hour battery</p>
+            <a class="btn" href="compare.html#gadgets">Compare</a>
+          </article>
+          <article class="card" data-category="gadgets" data-brand="Noise" data-type="Smartwatch">
+            <img src="images/img52.jpg" alt="Noise smartwatch">
+            <h3>Noise ColorFit</h3>
+            <p class="price">₹2,999 · ★★★★☆ (4.2)</p>
+            <p>Noise · Smartwatch · Health tracking</p>
+            <a class="btn" href="compare.html#gadgets">Compare</a>
+          </article>
+          <article class="card" data-category="gadgets" data-brand="Sony" data-type="Earphones">
+            <img src="images/img54.jpg" alt="Sony wired earphones">
+            <h3>Sony Earphones</h3>
+            <p class="price">₹999 · ★★★★☆ (4.0)</p>
+            <p>Sony · Earphones · In-line microphone</p>
+            <a class="btn" href="compare.html#gadgets">Compare</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      This static frontend prototype has sample product listings and is not affiliated with Flipkart or any brand.
+    </footer>
+  </div>
+  <script>
+    const searchBox = document.getElementById("searchBox");
+    const brandFilter = document.getElementById("brandFilter");
+    const typeFilter = document.getElementById("typeFilter");
+    const cards = [...document.querySelectorAll(".card")];
+
+    function filterCards() {
+      const query = searchBox.value.trim().toLowerCase();
+      const brand = brandFilter.value;
+      const type = typeFilter.value;
+
+      cards.forEach((card) => {
+        const text = card.textContent.toLowerCase();
+        const matchesQuery = !query || text.includes(query);
+        const matchesBrand = !brand || card.dataset.brand === brand;
+        const matchesType = !type || card.dataset.type === type;
+        card.hidden = !(matchesQuery && matchesBrand && matchesType);
+      });
+    }
+
+    [searchBox, brandFilter, typeFilter].forEach((control) => {
+      control.addEventListener(control === searchBox ? "input" : "change", filterCards);
+    });
+  </script>
+</body>
+</html>
